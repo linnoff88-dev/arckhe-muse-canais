@@ -1,10 +1,10 @@
 # muse-canais
 
-[![muse-canais](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![muse-canais](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-muse-canais/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
-📖 **Guía de uso (landing + paso a paso):** **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+📖 **Guía de uso (landing + paso a paso):** **https://linnoff88-dev.github.io/arckhe-muse-canais/guia/es/**
 
 ## Qué es
 
@@ -13,7 +13,7 @@ muse-canais revisa tus canales de YouTube y muestra qué videos recientes están
 ## Usar
 
 ```bash
-git clone https://github.com/linnoff88-dev/muse-canais ~/projetos/muse-canais
+git clone https://github.com/linnoff88-dev/arckhe-muse-canais ~/projetos/muse-canais
 cd ~/projetos/muse-canais
 python3 muse.py --atualiza-canais --dry   # descubre los canales y solo muestra
 python3 muse.py --ideias                  # guarda el informe + 8 ideas
