@@ -7,7 +7,7 @@ description: O que está funcionando nos nossos canais do YouTube — lê o feed
 
 ```bash
 cd ~/projetos/muse-canais
-python3 muse.py --ideias          # vencedores + 8 ideias → ~/projetos/output/muse-canais/<data>/muse.md
+python3 muse.py --ideias          # vencedores + 8 ideias → ~/projetos/output/arckhe-muse-canais/<data>/muse.md
 python3 muse.py --dry             # só olhar
 ```
 

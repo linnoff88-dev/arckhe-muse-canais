@@ -1,8 +1,8 @@
 ï»¿# muse-canais
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -25,7 +25,7 @@ python3 muse.py --atualiza-canais --dry   # descobre os canais e sêÂ³ mostr
 python3 muse.py --ideias                  # grava relatêÂ³rio + 8 ideias
 ```
 
-RelatêÂ³rio: `~/projetos/output/muse-canais/<data>/muse.md` (e `muse.json`).
+RelatêÂ³rio: `~/projetos/output/arckhe-muse-canais/<data>/muse.md` (e `muse.json`).
 
 | OpêÂ§êÂ£o | Faz |
 |---|---|
@@ -69,6 +69,6 @@ LicenêÂ§a: MIT.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

@@ -19,7 +19,7 @@ python3 muse.py --atualiza-canais --dry   # discovers the channels and only disp
 python3 muse.py --ideias                  # saves a report + 8 ideas
 ```
 
-Report: `~/projetos/output/muse-canais/<data>/muse.md` (and `muse.json`).
+Report: `~/projetos/output/arckhe-muse-canais/<data>/muse.md` (and `muse.json`).
 
 | Option | Does |
 |---|---|

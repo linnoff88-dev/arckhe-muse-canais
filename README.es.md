@@ -19,7 +19,7 @@ python3 muse.py --atualiza-canais --dry   # descubre los canales y solo muestra
 python3 muse.py --ideias                  # guarda el informe + 8 ideas
 ```
 
-Informe: `~/projetos/output/muse-canais/<data>/muse.md` (y `muse.json`).
+Informe: `~/projetos/output/arckhe-muse-canais/<data>/muse.md` (y `muse.json`).
 
 | Opción | Hace |
 |---|---|
