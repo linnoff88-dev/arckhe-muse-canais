@@ -1,6 +1,6 @@
 # muse-canais
 
-[![muse-canais](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-muse-canais/guia/es/)
+[![muse-canais](https://linnoff88-dev.github.io/arckhe-muse-canais/guia/)](https://linnoff88-dev.github.io/arckhe-muse-canais/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español**
 
